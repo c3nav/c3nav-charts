@@ -145,9 +145,11 @@ c3nav:
 
   # celery settings
   celery:
-    # celery broker url. Will be autopopulated if left empty and bundled redis or rabbitmq is used.
+    # celery broker url. If left empty, autopopulated for bundled redis or rabbitmq, otherwise derived
+    # from c3nav.redis.location with database 2.
     broker: 
-    # celery backend url. Will be autopopulated if left empty and bundled redis is used.
+    # celery backend url. If left empty, autopopulated for bundled redis, otherwise derived from
+    # c3nav.redis.location with database 1.
     backend:
 
   # sentry config
