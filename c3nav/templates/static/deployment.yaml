@@ -162,7 +162,7 @@ spec:
           persistentVolumeClaim:
             claimName: {{ include "c3nav.pvcName" . }}
           {{- else }}
-          emptyDir: {}
+          emptyDir:
             sizeLimit: 4Gi
           {{- end }}
         - name: tmp
