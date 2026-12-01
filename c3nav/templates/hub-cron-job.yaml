@@ -14,7 +14,7 @@ spec:
         metadata:
           name: {{ printf "%s-hub-conrjob" (include "c3nav.fullname" .) }}
           labels:
-            {{- include "c3nav.selectorLabels" . | nindent 10 }}
+            {{- include "c3nav.selectorLabels" . | nindent 12 }}
         spec:
           {{- with .Values.image.pullSecrets }}
           imagePullSecrets:
