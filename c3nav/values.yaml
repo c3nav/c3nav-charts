@@ -245,6 +245,9 @@ core:
   uwsgiWorkers: 4
 
   extraEnv: []
+  # Extra volumes for the pods; extraVolumeMounts are added to all containers, init containers included.
+  extraVolumes: []
+  extraVolumeMounts: []
 
   podExtraAnnotations: {}
 
@@ -414,6 +417,9 @@ websocket:
 # c3nav task worker service
 workers:
   extraEnv: []
+  # Extra volumes for the pods; extraVolumeMounts are added to all containers, init containers included.
+  extraVolumes: []
+  extraVolumeMounts: []
 
   podExtraAnnotations: {}
 
@@ -611,6 +617,9 @@ static:
     pullSecrets: []
 
   extraEnv: []
+  # Extra volumes for the pods; extraVolumeMounts are added to all containers, init containers included.
+  extraVolumes: []
+  extraVolumeMounts: []
 
   podExtraAnnotations: {}
 
